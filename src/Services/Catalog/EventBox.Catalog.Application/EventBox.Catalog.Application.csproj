@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Shared\EventBox.Contracts\EventBox.Contracts.csproj" />
+    <ProjectReference Include="..\EventBox.Catalog.Domain\EventBox.Catalog.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Gateways/">
+    <Project Path="src/Gateways/EventBox.Gateway/EventBox.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Booking/">
+    <Project Path="src/Services/Booking/EventBox.Booking.API/EventBox.Booking.API.csproj" />
+  </Folder>
+  <Folder Name="/Services/Catalog/">
+    <Project Path="src/Services/Catalog/EventBox.Catalog.API/EventBox.Catalog.API.csproj" />
+    <Project Path="src/Services/Catalog/EventBox.Catalog.Application/EventBox.Catalog.Application.csproj" />
+    <Project Path="src/Services/Catalog/EventBox.Catalog.Domain/EventBox.Catalog.Domain.csproj" />
+    <Project Path="src/Services/Catalog/EventBox.Catalog.Infrastructure/EventBox.Catalog.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/Identity/">
+    <Project Path="src/Services/Identity/EventBox.Identity.API/EventBox.Identity.API.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="src/Shared/EventBox.Contracts/EventBox.Contracts.csproj" />
+  </Folder>
+</Solution>
