@@ -8,9 +8,6 @@
   </Folder>
   <Folder Name="/Services/Catalog/">
     <Project Path="src/Services/Catalog/EventBox.Catalog.API/EventBox.Catalog.API.csproj" />
-    <Project Path="src/Services/Catalog/EventBox.Catalog.Application/EventBox.Catalog.Application.csproj" />
-    <Project Path="src/Services/Catalog/EventBox.Catalog.Domain/EventBox.Catalog.Domain.csproj" />
-    <Project Path="src/Services/Catalog/EventBox.Catalog.Infrastructure/EventBox.Catalog.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/Services/Identity/">
     <Project Path="src/Services/Identity/EventBox.Identity.API/EventBox.Identity.API.csproj" />
